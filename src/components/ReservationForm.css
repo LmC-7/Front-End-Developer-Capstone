@@ -1,0 +1,238 @@
+.reservation-form-container {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 40px 20px;
+  background-color: var(--color-white);
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.reservation-page {
+  width: 100%;
+}
+
+.reservation-page h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: var(--color-primary-green);
+  font-size: var(--size-32);
+}
+
+.reservation-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-weight: var(--weight-medium);
+  color: var(--color-dark-gray);
+  font-size: var(--size-16);
+}
+
+.required {
+  color: var(--color-error-red);
+}
+
+.form-group input,
+.form-group select {
+  padding: 12px;
+  border: 2px solid var(--color-light-gray);
+  border-radius: 8px;
+  font-size: var(--size-16);
+  font-family: var(--font-body);
+  transition: all 0.3s ease;
+  background-color: var(--color-white);
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: var(--color-primary-green);
+  box-shadow: 0 0 0 3px rgba(73, 94, 87, 0.1);
+}
+
+.form-group input[aria-invalid='true'],
+.form-group select[aria-invalid='true'] {
+  border-color: var(--color-error-red);
+  background-color: rgba(239, 68, 68, 0.05);
+}
+
+.error-message {
+  color: var(--color-error-red);
+  font-size: var(--size-14);
+  font-weight: var(--weight-medium);
+  margin-top: 4px;
+}
+
+.form-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+/* Buttons */
+.btn-primary,
+.btn-secondary {
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-size: var(--size-16);
+  font-weight: var(--weight-medium);
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+  font-family: var(--font-body);
+}
+
+.btn-primary {
+  background-color: var(--color-primary-yellow);
+  color: var(--color-dark-gray);
+}
+
+.btn-primary:hover {
+  background-color: #f0c500;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(244, 206, 20, 0.3);
+}
+
+.btn-primary:active {
+  background-color: var(--color-primary-green);
+  color: var(--color-white);
+  transform: translateY(0);
+}
+
+.btn-secondary {
+  background-color: var(--color-light-gray);
+  color: var(--color-dark-gray);
+}
+
+.btn-secondary:hover {
+  background-color: #d0d3d5;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.btn-secondary:active {
+  transform: translateY(0);
+}
+
+/* Success Message */
+.success-message {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.success-message h2 {
+  color: var(--color-success-green);
+  margin-bottom: 20px;
+  font-size: var(--size-32);
+}
+
+.success-message p {
+  color: var(--color-dark-gray);
+  font-size: var(--size-16);
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .reservation-form-container {
+    margin: 30px auto;
+    padding: 30px 20px;
+    border-radius: 8px;
+  }
+
+  .reservation-page h2 {
+    font-size: var(--size-24);
+    margin-bottom: 20px;
+  }
+
+  .reservation-form {
+    gap: 15px;
+  }
+
+  .form-group label {
+    font-size: var(--size-14);
+  }
+
+  .form-group input,
+  .form-group select {
+    padding: 10px;
+    font-size: var(--size-14);
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    padding: 12px 20px;
+    font-size: var(--size-14);
+  }
+
+  .form-actions {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .reservation-form-container {
+    margin: 15px auto;
+    padding: 25px 18px;
+  }
+
+  .reservation-page h2 {
+    font-size: var(--size-20);
+    margin-bottom: 15px;
+  }
+
+  .reservation-form {
+    gap: 12px;
+  }
+
+  .form-group {
+    gap: 6px;
+  }
+
+  .form-group label {
+    font-size: var(--size-14);
+  }
+
+  .form-group input,
+  .form-group select {
+    padding: 10px;
+    font-size: var(--size-14);
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    padding: 10px 16px;
+    font-size: var(--size-14);
+  }
+
+  .form-actions {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .success-message {
+    padding: 40px 20px;
+  }
+
+  .success-message h2 {
+    font-size: var(--size-24);
+  }
+
+  .success-message p {
+    font-size: var(--size-14);
+  }
+}

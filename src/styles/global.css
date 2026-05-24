@@ -1,0 +1,159 @@
+/* Color Palette */
+:root {
+  --color-primary-yellow: #f4ce14;
+  --color-primary-green: #495e57;
+  --color-secondary-orange: #ee9972;
+  --color-light-cream: #fbdabb;
+  --color-light-gray: #edefee;
+  --color-dark-gray: #333333;
+  --color-success-green: #10b981;
+  --color-error-red: #ef4444;
+  --color-white: #ffffff;
+
+  /* Typography */
+  --font-heading: 'Markazi Text', serif;
+  --font-body: 'Karla', sans-serif;
+
+  /* Font Sizes */
+  --size-14: 14px;
+  --size-16: 16px;
+  --size-18: 18px;
+  --size-20: 20px;
+  --size-24: 24px;
+  --size-32: 32px;
+  --size-40: 40px;
+  --size-48: 48px;
+
+  /* Font Weights */
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-bold: 700;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--size-16);
+  line-height: 1.6;
+  color: var(--color-dark-gray);
+  background-color: var(--color-white);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  font-weight: var(--weight-bold);
+  color: var(--color-primary-green);
+}
+
+h1 {
+  font-size: var(--size-48);
+}
+
+h2 {
+  font-size: var(--size-40);
+}
+
+h3 {
+  font-size: var(--size-32);
+}
+
+h4 {
+  font-size: var(--size-24);
+}
+
+h5 {
+  font-size: var(--size-20);
+}
+
+h6 {
+  font-size: var(--size-18);
+}
+
+p {
+  font-family: var(--font-body);
+  font-size: var(--size-16);
+  font-weight: var(--weight-regular);
+}
+
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+  border: none;
+  padding: 12px 24px;
+  font-size: var(--size-16);
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+input,
+textarea,
+select {
+  font-family: var(--font-body);
+  font-size: var(--size-16);
+  padding: 12px;
+  border: 2px solid var(--color-light-gray);
+  border-radius: 8px;
+  transition: border-color 0.3s ease;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: var(--color-primary-green);
+  box-shadow: 0 0 0 3px rgba(73, 94, 87, 0.1);
+}
+
+input::placeholder {
+  color: #999;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Responsive Grid */
+@media (max-width: 768px) {
+  h1 {
+    font-size: var(--size-32);
+  }
+
+  h2 {
+    font-size: var(--size-24);
+  }
+
+  h3 {
+    font-size: var(--size-20);
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: var(--size-24);
+  }
+
+  h2 {
+    font-size: var(--size-20);
+  }
+}

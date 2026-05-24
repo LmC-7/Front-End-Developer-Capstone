@@ -1,0 +1,153 @@
+.header {
+  background-color: var(--color-white);
+  border-bottom: 2px solid var(--color-light-gray);
+  padding: 20px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.header-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Hamburger Menu */
+.hamburger-menu {
+  display: none;
+  flex-direction: column;
+  justify-content: space-around;
+  width: 40px;
+  height: 40px;
+  background: none;
+  padding: 0;
+  border: none;
+  cursor: pointer;
+}
+
+.hamburger-line {
+  width: 100%;
+  height: 3px;
+  background-color: var(--color-primary-green);
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* Little Lemon Logo - Center */
+.header-logo {
+  display: flex;
+  justify-content: center;
+  flex: 1;
+}
+
+.little-lemon-img {
+  height: 60px;
+  width: auto;
+  object-fit: contain;
+  max-width: 100%;
+}
+
+/* Main Logo - Right */
+.header-branding {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.main-logo {
+  height: 60px;
+  width: auto;
+  object-fit: contain;
+  max-width: 100%;
+}
+
+/* Mobile Navigation */
+.mobile-nav {
+  display: none;
+  background-color: var(--color-white);
+  border-top: 1px solid var(--color-light-gray);
+  padding: 20px;
+  flex-direction: column;
+  gap: 15px;
+  animation: slideDown 0.3s ease;
+}
+
+.mobile-nav a {
+  text-decoration: none;
+  color: var(--color-primary-green);
+  font-weight: var(--weight-medium);
+  font-size: var(--size-18);
+  padding: 10px;
+  transition: color 0.3s ease;
+}
+
+.mobile-nav a:hover {
+  color: var(--color-secondary-orange);
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Tablet View */
+@media (max-width: 768px) {
+  .hamburger-menu {
+    display: flex;
+  }
+
+  .mobile-nav {
+    display: flex;
+  }
+
+  .header-container {
+    grid-template-columns: auto 1fr auto;
+  }
+
+  .little-lemon-img {
+    height: 50px;
+  }
+
+  .main-logo {
+    height: 50px;
+  }
+}
+
+/* Mobile View */
+@media (max-width: 480px) {
+  .header-container {
+    gap: 10px;
+    padding: 0 15px;
+  }
+
+  .little-lemon-img,
+  .main-logo {
+    height: 40px;
+  }
+
+  .hamburger-menu {
+    width: 35px;
+    height: 35px;
+  }
+
+  .mobile-nav {
+    padding: 15px;
+    gap: 10px;
+  }
+
+  .mobile-nav a {
+    font-size: var(--size-16);
+    padding: 8px;
+  }
+}

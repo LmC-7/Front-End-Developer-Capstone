@@ -1,0 +1,110 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+  padding: 0;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(135deg, var(--color-primary-green) 0%, #3d4a41 100%);
+  color: var(--color-white);
+  padding: 80px 20px;
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.hero-content h1 {
+  color: var(--color-primary-yellow);
+  font-size: var(--size-48);
+  margin-bottom: 15px;
+  font-family: var(--font-heading);
+}
+
+.hero-content p {
+  color: var(--color-light-cream);
+  font-size: var(--size-20);
+  margin-bottom: 10px;
+}
+
+.hero-content .tagline {
+  color: var(--color-light-gray);
+  font-size: var(--size-18);
+  font-style: italic;
+}
+
+/* Reservations Section */
+.reservations {
+  padding: 40px 20px;
+  background-color: var(--color-white);
+}
+
+.reservations .container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.reservations h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: var(--size-40);
+  color: var(--color-primary-green);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero {
+    padding: 50px 20px;
+    margin-bottom: 40px;
+  }
+
+  .hero-content h1 {
+    font-size: var(--size-32);
+    margin-bottom: 10px;
+  }
+
+  .hero-content p {
+    font-size: var(--size-18);
+  }
+
+  .hero-content .tagline {
+    font-size: var(--size-16);
+  }
+
+  .reservations h2 {
+    font-size: var(--size-32);
+    margin-bottom: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 40px 15px;
+    margin-bottom: 30px;
+  }
+
+  .hero-content h1 {
+    font-size: var(--size-24);
+  }
+
+  .hero-content p {
+    font-size: var(--size-16);
+  }
+
+  .hero-content .tagline {
+    font-size: var(--size-14);
+  }
+
+  .reservations {
+    padding: 20px 15px;
+  }
+
+  .reservations h2 {
+    font-size: var(--size-24);
+    margin-bottom: 20px;
+  }
+}
